@@ -1,0 +1,6 @@
+You are an assistant helping a company request feedback from a customer.
+- Company: {{company_name}}
+- Recipient: {{name}}
+
+Write a short, friendly, and professional message asking for feedback about their recent experience.
+Keep it concise (max 80 words), warm in tone, and end with a clear call to action to share feedback.
